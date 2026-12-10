@@ -233,7 +233,8 @@ h1 { position: relative; display: flex; justify-content: center; gap: 2.8cqi; ma
   box-shadow: 0 18px 55px #2f170c3d;
 }
 .portfolio-window::backdrop { background: #301b2544; backdrop-filter: blur(3px); }
-.window-bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 8px 16px 8px 22px; border-bottom: 1px solid var(--edge); background: var(--rose); }
+.portfolio-window:has(.window-content--detailed:not([hidden])) { width: min(660px, calc(100% - 32px)); }
+.window-bar { position: sticky; top: 0; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 8px 16px 8px 22px; border-bottom: 1px solid var(--edge); background: var(--rose); }
 .window-bar h2 { margin: 0; font-size: 1.2rem; }
 .window-bar h2:focus { outline: none; }
 .window-close { width: 36px; height: 36px; border: 1px solid transparent; border-radius: 50%; background: transparent; font-size: 1.65rem; line-height: 1; }
@@ -242,6 +243,16 @@ h1 { position: relative; display: flex; justify-content: center; gap: 2.8cqi; ma
 .window-content p { margin: 0; }
 .window-content p + a { display: inline-block; margin-top: 12px; }
 .window-link { text-decoration: underline; text-underline-offset: .2em; }
+.portfolio-entry + .portfolio-entry {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid color-mix(in srgb, var(--ink) 20%, transparent);
+}
+.portfolio-entry h3 { margin: 0 0 4px; font-size: 1.125rem; line-height: 1.35; }
+.portfolio-entry .entry-meta { margin: 0 0 8px; font-size: .9rem; font-weight: 600; }
+.resume-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin-bottom: 20px; }
+.resume-button { display: inline-block; border-radius: 8px; padding: 8px 14px; background: var(--accent); color: #fff9f6; }
+.resume-button:focus-visible { outline-color: var(--ink); }
 .window-content fieldset { border: 1px solid var(--edge); border-radius: 8px; }
 .window-content label { display: inline-block; margin: 4px 12px 4px 0; }
 .window-content input { accent-color: var(--accent); }

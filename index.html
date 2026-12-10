@@ -32,7 +32,7 @@
     <header class="menu-bar">
       <a class="brand" href="#" aria-label="KarenOS home"><svg aria-hidden="true"><use href="#star"/></svg>KarenOS</a>
       <nav class="menu-list" aria-label="Desktop menu">
-        <details><summary>File</summary><div class="dropdown"><a href="#about">About me</a><a href="#projects">Projects</a><a href="#resume">Resume</a></div></details>
+        <details><summary>File</summary><div class="dropdown"><a href="#about">About me</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#resume">Resume</a></div></details>
         <details><summary>Edit</summary><div class="dropdown"><button type="button" id="copy-link">Copy site link</button></div></details>
         <details><summary>View</summary><div class="dropdown"><a href="#settings">Appearance</a></div></details>
         <details><summary>Window</summary><div class="dropdown"><a href="#">Show desktop</a></div></details>
@@ -84,12 +84,63 @@
         </div>
         <section class="window-content" data-section="about" data-title="About me" hidden>
           <p>Hi, I’m Karen Habib. I study electrical and computer engineering at NYU Tandon. I’m interested in hardware, embedded systems, software, and product.</p>
+          <a class="window-link" href="#experience">View my experience</a>
         </section>
-        <section class="window-content" data-section="projects" data-title="Projects" hidden>
-          <p>Project write-ups are coming soon.</p>
+        <section class="window-content window-content--detailed" data-section="experience" data-title="Experience" hidden>
+          <article class="portfolio-entry">
+            <h3>NYU VIP · High Performance Computing</h3>
+            <p class="entry-meta">Virtual Environment Penetration Tester · Sep 2026 to present</p>
+            <p>I assess security in authorized virtual lab environments, document vulnerabilities, and recommend fixes.</p>
+          </article>
+          <article class="portfolio-entry">
+            <h3>Loring Consulting Engineers</h3>
+            <p class="entry-meta">Electrical Engineering Intern · Jun to Aug 2026</p>
+            <p>I drafted and revised electrical power, lighting, receptacle, and fire-alarm plans for six commercial building projects in AutoCAD and Bluebeam. I built Excel load calculations and eQUEST energy models to support NYC Local Law 97 compliance, and helped with field inspections and equipment testing across five sites.</p>
+          </article>
+          <article class="portfolio-entry">
+            <h3>Teuscher::Lab · Portland State University</h3>
+            <p class="entry-meta">Undergraduate Researcher, altREU · Jun to Aug 2025</p>
+            <p>I proposed and led <em>Scram!</em>, a Chrome extension that uses natural language processing to flag fake job listings. I built the Python pipeline with Hugging Face Transformers and used more than 5,000 real job descriptions for training and evaluation. The extension caught 95% of fraudulent listings in testing. I also built the JavaScript extension and its Render-hosted API.</p>
+            <a class="window-link" href="https://github.com/KarenH8/Scram">Scram! on GitHub</a>
+          </article>
         </section>
-        <section class="window-content" data-section="resume" data-title="Resume" hidden>
-          <p>My resume is coming soon.</p>
+        <section class="window-content window-content--detailed" data-section="projects" data-title="Projects" hidden>
+          <article class="portfolio-entry">
+            <h3>4-Bit CPU Design</h3>
+            <p class="entry-meta">Verilog · Icarus Verilog · In progress</p>
+            <p>I’m building a custom 4-bit CPU for planned deployment on a Digilent Basys 3 FPGA. The datapath includes two independently enabled registers, an unsigned adder with carry-out, and a synchronous program counter that wraps across 16 addresses. I wrote self-checking testbenches for reset, register retention, arithmetic writeback, and clock-edge timing.</p>
+          </article>
+          <article class="portfolio-entry">
+            <h3>CO₂ Air Quality Monitor</h3>
+            <p class="entry-meta">C++ · ATmega32U4 · I²C · Oct 2026</p>
+            <p>I built a monitor that reads CO₂, temperature, and humidity from an SCD-41 sensor. A five-second timer interrupt tells the main loop when to take a reading and update an RGB LED based on the CO₂ concentration.</p>
+            <a class="window-link" href="https://github.com/KarenH8/f26-co-detector">Air Quality Monitor on GitHub</a>
+          </article>
+          <article class="portfolio-entry">
+            <h3>Self-Operating Trash Can</h3>
+            <p class="entry-meta">Team Lead · Arduino · Autodesk Fusion 360 · Sep to Dec 2024</p>
+            <p>I led the team and refined the internal structure over three prototype revisions. Ultrasonic sensors and servo motors opened the lid hands-free when someone was within about 30 cm. An LED screen showed the bin’s fill level in real time.</p>
+          </article>
+        </section>
+        <section class="window-content window-content--detailed" data-section="resume" data-title="Resume" hidden>
+          <div class="resume-actions">
+            <a class="resume-button" href="KarenHabib_Resume.pdf" target="_blank" rel="noopener">Open résumé PDF</a>
+            <a class="window-link" href="KarenHabib_Resume.pdf" download>Download PDF</a>
+          </div>
+          <article class="portfolio-entry">
+            <h3>Education</h3>
+            <p>NYU Tandon School of Engineering</p>
+            <p class="entry-meta">B.S. in Electrical and Computer Engineering · Expected May 2028</p>
+            <p>GPA 3.7 · Dean’s List every semester</p>
+          </article>
+          <article class="portfolio-entry">
+            <h3>Technical skills</h3>
+            <p>AutoCAD, Bluebeam, Fusion 360, electrical design and testing, Arduino, FPGA, Verilog, Python, C++, and JavaScript.</p>
+          </article>
+          <article class="portfolio-entry">
+            <h3>Honors</h3>
+            <p>NYU William J. Stolze Award for the highest sophomore GPA in Electrical and Computer Engineering.</p>
+          </article>
         </section>
         <section class="window-content" data-section="contact" data-title="Contact" hidden>
           <p>Find me on GitHub.</p>
