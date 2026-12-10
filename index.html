@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Karen Habib, ECE at NYU Tandon. Hardware, embedded systems, software, and product.">
+  <title>Karen Habib · KarenOS</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='19' fill='%23dcb3b2' stroke='%23421d16'/%3E%3Cpath d='M15 11v18m11-18L16 21l11 8' fill='none' stroke='white' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chewy&family=DM+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="star" viewBox="0 0 32 32"><path d="m16 3 3.3 8.5 9.1.6-7 5.9 2.2 8.9-7.6-5-7.6 5 2.2-8.9-7-5.9 9.1-.6z"/></symbol>
+    <symbol id="wifi" viewBox="0 0 32 32"><path d="M3 12a20 20 0 0 1 26 0M7 17a14 14 0 0 1 18 0m-14 5a8 8 0 0 1 10 0"/><circle cx="16" cy="26" r="1" fill="currentColor"/></symbol>
+    <symbol id="battery" viewBox="0 0 40 26"><rect x="1.5" y="4" width="33" height="18" rx="3"/><path d="M36 10h2.5v6H36" fill="currentColor"/><rect x="5.5" y="8" width="25" height="10" rx="1" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="home" viewBox="0 0 32 32"><path d="m2 15 14-13 14 13M5 13v16h22V13m-14 11v-6h6v6"/></symbol>
+    <symbol id="folder" viewBox="0 0 32 32"><path d="M2 8a3 3 0 0 1 3-3h7l4 3h11a3 3 0 0 1 3 3v13a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3z"/></symbol>
+    <symbol id="file" viewBox="0 0 32 32"><path d="M8 2h10l9 9v17a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm10 0v9h9m-15 6h9m-9 6h9"/></symbol>
+    <symbol id="mail" viewBox="0 0 32 32"><rect x="1.5" y="6" width="29" height="21" rx="3"/><path d="m3 8 13 11L29 8"/></symbol>
+    <symbol id="gear" viewBox="0 0 32 32"><path d="m13 2-.7 4-3 1.3-3.4-2.2-3 3 2.2 3.4-1.3 3L0 15v4l3.8.6 1.3 3L3 26l3 3 3.4-2.2 3 1.3.6 3.9h4l.7-3.9 3-1.3 3.4 2.2 3-3-2.2-3.4 1.3-3 3.8-.6v-4l-3.8-.6-1.3-3 2.2-3.4-3-3-3.4 2.2-3-1.3L17 2z" transform="translate(1 0) scale(.94)"/><circle cx="15" cy="16" r="5.2"/></symbol>
+    <symbol id="desktop-folder" viewBox="0 0 100 74">
+      <path class="folder-fill" d="M2 13Q2 2 13 2h22c7 0 10 2 15 7 3 3 7 4 12 4h26q10 0 10 11v39q0 9-9 9H12Q2 72 2 62Z"/>
+      <path class="folder-shine" d="M4 17V13Q4 4 13 4h22c7 0 10 3 15 8H13q-6 0-9 5Z"/>
+    </symbol>
+  </svg>
+
+  <div class="desktop">
+    <header class="menu-bar">
+      <a class="brand" href="#" aria-label="KarenOS home"><svg aria-hidden="true"><use href="#star"/></svg>KarenOS</a>
+      <nav class="menu-list" aria-label="Desktop menu">
+        <details><summary>File</summary><div class="dropdown"><a href="#about">About me</a><a href="#projects">Projects</a><a href="#resume">Resume</a></div></details>
+        <details><summary>Edit</summary><div class="dropdown"><button type="button" id="copy-link">Copy site link</button></div></details>
+        <details><summary>View</summary><div class="dropdown"><a href="#settings">Appearance</a></div></details>
+        <details><summary>Window</summary><div class="dropdown"><a href="#">Show desktop</a></div></details>
+        <details><summary>Help</summary><div class="dropdown"><a href="#contact">Contact Karen</a></div></details>
+      </nav>
+      <div class="status">
+        <svg aria-hidden="true"><use href="#wifi"/></svg>
+        <svg class="battery" aria-hidden="true" viewBox="0 0 40 26"><use href="#battery"/></svg>
+        <time id="clock"></time>
+      </div>
+    </header>
+
+    <main class="desktop-content">
+      <section class="hero" aria-labelledby="name">
+        <div class="hero-ornaments" aria-hidden="true">
+          <span class="sparkle sparkle-left"></span>
+          <span class="sparkle sparkle-right"></span>
+          <span class="orbit orbit-top"></span>
+          <span class="orbit orbit-bottom"></span>
+        </div>
+        <h1 id="name">
+          <span class="sr-only">Karen Habib</span>
+          <span class="name-word" aria-hidden="true"><span>K</span><span>A</span><span>R</span><span>E</span><span>N</span></span>
+          <span class="name-word" aria-hidden="true"><span>H</span><span>A</span><span>B</span><span>i</span><span>B</span></span>
+        </h1>
+        <p class="affiliation">ECE @ NYU Tandon</p>
+        <p class="interests">hardware · embedded · software · product</p>
+      </section>
+
+      <nav class="folders" aria-label="Portfolio sections">
+        <a href="#about"><svg aria-hidden="true"><use href="#desktop-folder"/></svg><span>About me</span></a>
+        <a href="#projects"><svg aria-hidden="true"><use href="#desktop-folder"/></svg><span>Projects</span></a>
+        <a href="#resume"><svg aria-hidden="true"><use href="#desktop-folder"/></svg><span>Resume</span></a>
+        <a href="#contact"><svg aria-hidden="true"><use href="#desktop-folder"/></svg><span>Contact</span></a>
+      </nav>
+
+      <nav class="dock" aria-label="Dock">
+        <a href="#" aria-label="Home" title="Home" aria-current="page"><svg aria-hidden="true"><use href="#home"/></svg></a>
+        <a href="#projects" aria-label="Projects" title="Projects"><svg aria-hidden="true"><use href="#folder"/></svg></a>
+        <a href="#resume" aria-label="Resume" title="Resume"><svg aria-hidden="true"><use href="#file"/></svg></a>
+        <a href="#contact" aria-label="Contact" title="Contact"><svg aria-hidden="true"><use href="#mail"/></svg></a>
+        <a href="#settings" aria-label="Settings" title="Settings"><svg aria-hidden="true"><use href="#gear"/></svg></a>
+      </nav>
+
+      <dialog class="portfolio-window" id="portfolio-window" aria-labelledby="window-title">
+        <div class="window-bar">
+          <h2 id="window-title" tabindex="-1"></h2>
+          <form method="dialog"><button class="window-close" aria-label="Close window">×</button></form>
+        </div>
+        <section class="window-content" data-section="about" data-title="About me" hidden>
+          <p>Hi, I’m Karen Habib. I study electrical and computer engineering at NYU Tandon. I’m interested in hardware, embedded systems, software, and product.</p>
+        </section>
+        <section class="window-content" data-section="projects" data-title="Projects" hidden>
+          <p>Project write-ups are coming soon.</p>
+        </section>
+        <section class="window-content" data-section="resume" data-title="Resume" hidden>
+          <p>My resume is coming soon.</p>
+        </section>
+        <section class="window-content" data-section="contact" data-title="Contact" hidden>
+          <p>Find me on GitHub.</p>
+          <a class="window-link" href="https://github.com/KarenH8">GitHub · KarenH8</a>
+        </section>
+        <section class="window-content" data-section="settings" data-title="Settings" hidden>
+          <fieldset>
+            <legend>Appearance</legend>
+            <label><input type="radio" name="theme" value="rose" checked> Rose</label>
+            <label><input type="radio" name="theme" value="plum"> Plum</label>
+          </fieldset>
+        </section>
+      </dialog>
+    </main>
+  </div>
+  <p class="toast" id="toast" role="status"></p>
+</body>
+</html>
